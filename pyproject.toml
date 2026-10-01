@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trackfish3d"
+version = "0.1.0"
+description = "Geometry-supervised multi-camera 3D tracking for schooling fish"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+dependencies = [
+  "motmetrics>=1.4",
+  "numpy>=1.24,<2",
+  "pycocotools>=2.0.7",
+  "scipy>=1.10",
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+trackfish3d-train = "train:main"
+trackfish3d-infer = "infer:main"
+trackfish3d-evaluate = "evaluate:main"
+trackfish3d-sort3d = "sort3d:main"
+
+[tool.setuptools]
+py-modules = ["train", "infer", "evaluate", "sort3d"]
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+include = ["utils*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
