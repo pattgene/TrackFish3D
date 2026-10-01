@@ -133,3 +133,19 @@ Included checkpoint folders:
 - `trackfish3d-SAM3`
 - `trackfish3d-YOLO26+SAM2`
 - `trackfish3d-3D-ZeF`
+
+## 📚 Citation
+
+If you use TrackFish3D in your research, please cite:
+
+```bibtex
+@misc{phurtivilai2026trackfish3dselfsupervised3dtracking,
+	title={TrackFish3D: Self-Supervised 3D Tracking of Schooling Fish from Multi-view Videos}, 
+	author={Patt Phurtivilai and Zhiyang Dou and Yifan Wu and Kinfung Chu and Yuan Liu and Lei Yang and Wenping Wang and Taku Komura},
+	year={2026},
+	eprint={2609.38347},
+	archivePrefix={arXiv},
+	primaryClass={cs.CV},
+	url={https://arxiv.org/abs/2609.38347}, 
+}
+```
