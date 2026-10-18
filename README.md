@@ -4,7 +4,7 @@
 	Patt Phurtivilai<sup>1</sup> &nbsp;
 	Zhiyang Dou<sup>1,&dagger;</sup> &nbsp;
 	Yifan Wu<sup>1</sup> &nbsp;
-	Kinfung Chu<sup>1</sup> &nbsp;
+	Kinfung Chu<sup>4</sup> &nbsp;
 	Yuan Liu<sup>2</sup> &nbsp;
 	Lei Yang<sup>1</sup> &nbsp;
 	Wenping Wang<sup>3</sup> &nbsp;
@@ -14,7 +14,8 @@
 <p align="center">
 	<sup>1</sup> The University of Hong Kong, Hong Kong, China<br />
 	<sup>2</sup> Hong Kong University of Science and Technology, Hong Kong, China<br />
-	<sup>3</sup> Texas A&amp;M University, College Station, TX, USA
+	<sup>3</sup> Texas A&amp;M University, College Station, TX, USA<br />
+	<sup>4</sup> Centre for Transformative Garment Production
 	<br />
 	<sup>&dagger;</sup> Corresponding authors
 </p>
