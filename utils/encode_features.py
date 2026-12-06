@@ -207,9 +207,10 @@ class GeometricFeatureEncoder(nn.Module):
                 Shape must be [N, dino_feat_dim] aligned with `detections` order.
             return_parts: if True, additionally return geom_feats and dino_feats.
         """
-        # If DINO feats are already provided (cached), we can skip decoding images entirely.
-        # Geometry features only need normalization by (W,H), which we treat as scene-level constants.
-        if cached_dino_feats is not None:
+        # If DINO feats are already provided (cached), or DINO is disabled, we can skip decoding
+        # images entirely. Geometry features only need normalization by (W,H), which we treat as
+        # scene-level constants; decoded images would otherwise accumulate in `_image_cache`.
+        if cached_dino_feats is not None or not self.use_dino:
             cam_images = None
         else:
             cam_images = {cam_id: self.load_image(path) for cam_id, path in enumerate(images_frame_path)}
